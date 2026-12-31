@@ -296,7 +296,8 @@ def scene_netmap(s):
         cls = s.anim([(0, "transform:scale(0)"), (t, "transform:scale(0)"), (t + 1.6, "transform:scale(1.25)"), (t + 3, "transform:scale(1)"),
                       (96, "transform:scale(1)"), (98, "transform:scale(0)"), (100, "transform:scale(0)")])
         dots.append(g(inner, cls, (x, y)))
-    pop(page(84, 64, WHITE), 0, 0, 2)
+    beat = s.anim([(0, "transform:scale(1)"), (4, "transform:scale(1)"), (6, "transform:scale(1.14)"), (9, "transform:scale(1)"), (100, "transform:scale(1)")])
+    dots.append(g(page(84, 64, WHITE), beat))
     angles = [-152, -98, -38, 18, 82, 146]
     kids = [3, 2, 3, 3, 2, 3]
     for i, (a, k) in enumerate(zip(angles, kids)):
